@@ -1,0 +1,22 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+table::-webkit-scrollbar {
+  height: 8px;
+}
+
+table::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 20px;
+}
